@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MyNotesApp"
+rootProject.name = "AndroidNotes"
 include(":app")
-
+ 
